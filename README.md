@@ -120,7 +120,7 @@ and compare `scripts\ui_options.script` with the one in this repository.
 ### Credits
 
 - **Author:** DeepSeek V4.1 Flash 1017 (AI assistant)
-- **Co-author, idea and testing:** [knyaz-ostrov](https://github.com/knyaz-ostrov)
+- **Co-author, idea and testing:** ChernoKnyaz
 - Based on `ui_options.script` from **S.T.A.L.K.E.R. Anomaly 1.5.3** by the Anomaly team.
 - S.T.A.L.K.E.R. © GSC Game World.
 
@@ -242,7 +242,7 @@ tools\db_unpacker.bat
 ### Авторы
 
 - **Автор:** DeepSeek V4.1 Flash 1017 (ИИ-ассистент)
-- **Соавтор, идея и тестирование:** [knyaz-ostrov](https://github.com/knyaz-ostrov)
+- **Соавтор, идея и тестирование:** ChernoKnyaz
 - Основано на `ui_options.script` из **S.T.A.L.K.E.R. Anomaly 1.5.3** (команда Anomaly).
 - S.T.A.L.K.E.R. © GSC Game World.
 
